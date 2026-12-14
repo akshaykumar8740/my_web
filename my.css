@@ -1,0 +1,31 @@
+button {
+    background-color: rgb(218, 65, 184);
+    color: blanchedalmond;
+    border: double;
+    border-radius: 19%;
+    position: static;
+    border: block end 20px;
+    top: 20px;
+    margin: 20px;
+    display: block;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5%;
+    padding-right: 5%;
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.button {
+    position: static;
+    top: 2%;
+    width: 0%;
+    z-index: 1%;
+}
+button:hover {
+    background-color: red;
+    padding-bottom: 12px;
+    padding-left: 6%;
+    padding-right: 6%;
+    padding-top: 12px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
